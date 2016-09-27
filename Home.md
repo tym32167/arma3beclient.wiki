@@ -1,1 +1,1 @@
-[RU](../Home_RU)
+[RU](Home_RU)
