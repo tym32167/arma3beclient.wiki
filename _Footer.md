@@ -1,1 +1,1 @@
-Footer
+Artem Muradov, 2016
